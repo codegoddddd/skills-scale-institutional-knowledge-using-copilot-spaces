@@ -360,7 +360,7 @@ Delivery Leads provide day-to-day coordination of delivery activities, remove im
 ## How to Use These Personas
 
 ### During Project Initiation
-- Use the **Role Identification Checklist** (see below) to determine which personas are needed
+- Use the **Role Identification Checklist** (in role-identification-template.md) to determine which personas are needed
 - Clarify decision authority and responsibilities for each assigned role
 - Document interactions and communication cadence
 
